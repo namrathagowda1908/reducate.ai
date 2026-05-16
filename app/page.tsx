@@ -7,6 +7,7 @@ import Testimonials from '../sections/Testimonials'
 import CTA from '../sections/CTA'
 import Footer from '../sections/Footer'
 
+
 export default function Home() {
   return (
     <main className="bg-dark text-white">
